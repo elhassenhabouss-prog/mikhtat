@@ -47,6 +47,12 @@ export default defineConfig({
     rollupOptions: {
       output: {
         manualChunks(id: string) {
+          // keep Vite's preload helper out of the entry: the engine's font-subsetting
+          // worker imports engine chunks, and must never pull in (and run) the app entry
+          if (id.includes("preload-helper")) return "preload-helper";
+          // the font-subsetting worker (Excalidraw 0.18 prod build) needs only these worker-safe chunks;
+          // bundling them separately keeps window/document code out of the worker
+          if (/@excalidraw[\\/]excalidraw[\\/]dist[\\/]prod[\\/](chunk-EIO257PC|chunk-SRAX5OIU|chunk-ZUYEQ4TG|subset-shared\.chunk)/.test(id)) return "font-subset";
           if (/node_modules\/(react|react-dom|scheduler)\//.test(id)) return "react";
         }
       }
