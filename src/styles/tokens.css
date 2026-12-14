@@ -1,0 +1,31 @@
+/* MIKHTAT design tokens — values checked with replica-design contrast.py (0 AA failures) */
+:root, [data-theme="light"] {
+  --bg: #FBF8F1; --surface: #FFFDF8; --surface-2: #F3EEE3; --surface-glass: rgba(255,253,248,.92);
+  --border: #E6DFD0; --border-input: #8F8775; --text: #1F2421; --text-muted: #5E625C;
+  --accent: #0B6E5F; --accent-hover: #095C4F; --accent-soft: #E1F2EE; --on-accent: #fff;
+  --sand: #C9A46A; --sand-soft: #F4EAD7; --sand-ink: #7A5A26;
+  --danger: #B42318; --danger-soft: #FDECEA; --success: #13795B;
+  --shadow-1: 0 1px 2px rgba(40,32,16,.06), 0 1px 1px rgba(40,32,16,.04);
+  --shadow-2: 0 6px 20px -6px rgba(40,32,16,.16), 0 2px 6px rgba(40,32,16,.06);
+  --shadow-3: 0 18px 48px -12px rgba(40,32,16,.28);
+  --canvas-bg: #FBF8F1;
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --bg: #141615; --surface: #1C1F1E; --surface-2: #252927; --surface-glass: rgba(28,31,30,.92);
+  --border: #323735; --border-input: #7D857F; --text: #ECEAE4; --text-muted: #A4A9A3;
+  --accent: #3CC4AA; --accent-hover: #5AD3BB; --accent-soft: #173A34; --on-accent: #0C1513;
+  --sand: #D7B57C; --sand-soft: #2E281D; --sand-ink: #E3C793;
+  --danger: #F97066; --danger-soft: #3A1F1D; --success: #47CD89;
+  --shadow-1: 0 1px 2px rgba(0,0,0,.4);
+  --shadow-2: 0 8px 24px -8px rgba(0,0,0,.6), 0 2px 6px rgba(0,0,0,.3);
+  --shadow-3: 0 20px 50px -12px rgba(0,0,0,.7);
+  --canvas-bg: #141615;
+  color-scheme: dark;
+}
+:root {
+  --font: "Plex Arabic", "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --r-sm: 6px; --r-md: 10px; --r-lg: 14px; --r-xl: 20px;
+  --ease: cubic-bezier(.2,.7,.2,1);
+  --t-fast: 120ms; --t-med: 200ms;
+}

@@ -1,0 +1,40 @@
+feature,area,priority,original,clone,notes
+infinite canvas pan/zoom,canvas,must,yes,yes,
+grid toggle + snap to grid,canvas,must,yes,yes,
+smart alignment guides,canvas,must,yes,yes,object snapping
+select / multi-select / marquee,canvas,must,yes,yes,
+move rotate resize,canvas,must,yes,yes,
+group / ungroup,canvas,must,yes,yes,
+lock / unlock,canvas,must,yes,yes,
+z-order layers,canvas,must,yes,yes,
+undo / redo,canvas,must,yes,yes,
+minimap,canvas,should,yes,yes,
+fullscreen,canvas,should,no,yes,implemented; not exercised in test browser
+tools: select hand pen eraser,tools,must,yes,yes,
+tools: rect ellipse diamond,tools,must,yes,yes,
+tool: triangle,tools,must,no,yes,MIKHTAT addition
+tools: line / curve,tools,must,yes,yes,
+arrows + elbow connectors bound to shapes,tools,must,yes,yes,
+text (Arabic RTL),tools,must,yes,yes,
+sticky notes,tools,must,yes,yes,
+image insert,tools,must,yes,yes,
+frames,tools,must,yes,yes,
+highlighter,tools,must,no,yes,MIKHTAT addition
+contextual properties panel,tools,must,yes,yes,
+auto layout / distribute / align,smart,must,partial,yes,auto layout is MIKHTAT addition
+mind-map quick branches,smart,must,partial,yes,
+freehand → shape recognition,smart,should,yes,yes,
+mermaid → editable elements,smart,must,yes,yes,
+outline text → mind map,smart,must,no,yes,MIKHTAT addition
+templates library (12),templates,must,no,yes,MIKHTAT addition
+projects home (search rename duplicate trash favourites folders thumbnails),projects,must,no,yes,MIKHTAT addition
+autosave + restore last project,projects,must,partial,yes,
+export PNG SVG PDF JSON + selection only,export,must,partial,yes,PDF is MIKHTAT addition
+backup / restore all projects,export,must,no,yes,
+ar / fr / en + RTL,settings,must,yes,yes,
+light / dark / system theme,settings,must,yes,yes,
+shortcuts guide,settings,should,yes,yes,
+PWA offline install,platform,must,yes,yes,SW + precache built and statically verified; offline not exercised (test browser blocks service workers)
+mobile touch UX,platform,must,yes,yes,"compact toolbar, bottom sheet, touch drawing verified at 375x812"
+live collaboration,cloud,could,yes,skip,needs servers; user forbids paid servers
+AI text-to-diagram,cloud,could,yes,skip,needs paid AI; fake AI forbidden

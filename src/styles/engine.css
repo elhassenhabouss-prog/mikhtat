@@ -1,0 +1,62 @@
+/* Engine integration: the stock chrome is hidden — MIKHTAT renders its own UI around the canvas. */
+.excalidraw {
+  --ui-font: var(--font);
+  --color-selection: #0B6E5F;
+  --color-primary: var(--accent);
+  --color-primary-darker: var(--accent-hover);
+  --color-primary-darkest: var(--accent-hover);
+  --color-primary-light: var(--accent-soft);
+  --color-primary-hover: var(--accent-hover);
+  --color-brand-hover: var(--accent-hover);
+  --color-brand-active: var(--accent);
+  --color-surface-primary-container: var(--accent-soft);
+  --island-bg-color: var(--surface);
+  --default-border-color: var(--border);
+  --popup-bg-color: var(--surface);
+  --border-radius-lg: 12px;
+  --shadow-island: var(--shadow-2);
+  font-family: var(--font);
+}
+.excalidraw.theme--dark { --color-selection: #1E8A75; }
+.excalidraw, .excalidraw .excalidraw-container { background: transparent !important; }
+
+/* hide stock chrome */
+.excalidraw .App-menu_top,
+.excalidraw .App-bottom-bar,
+.excalidraw .layer-ui__wrapper__footer,
+.excalidraw .layer-ui__wrapper__footer-left,
+.excalidraw .layer-ui__wrapper__footer-right,
+.excalidraw .layer-ui__wrapper__footer-center,
+.excalidraw .welcome-screen-center,
+.excalidraw .welcome-screen-decor,
+.excalidraw .HintViewer,
+.excalidraw .main-menu-trigger,
+.excalidraw .default-sidebar-trigger,
+.excalidraw .sidebar-trigger,
+.excalidraw .help-icon,
+.excalidraw .encrypted-icon,
+.excalidraw .App-toolbar,
+.excalidraw .mobile-misc-tools-container,
+.excalidraw .disable-zen-mode,
+.excalidraw .scroll-back-to-content,
+.excalidraw .App-menu__left,
+.excalidraw .layer-ui__wrapper__top-right { display: none !important; }
+
+/* context menu, in MIKHTAT style */
+.excalidraw .context-menu {
+  border-radius: 14px !important; padding: 6px !important; border: 1px solid var(--border) !important;
+  background: var(--surface) !important; box-shadow: var(--shadow-2) !important; min-width: 220px;
+}
+.excalidraw .context-menu-item { border-radius: 9px !important; font-family: var(--font) !important; font-size: 13.5px !important; color: var(--text) !important; }
+.excalidraw .context-menu-item:hover { background: var(--surface-2) !important; color: var(--text) !important; }
+.excalidraw .context-menu-item.dangerous:hover { background: var(--danger-soft) !important; color: var(--danger) !important; }
+.excalidraw .context-menu-item__shortcut { opacity: .55; font-family: var(--font); }
+.excalidraw .context-menu-item-separator { border-color: var(--border) !important; }
+
+/* text editing keeps the board's look */
+.excalidraw .excalidraw-wysiwyg { caret-color: var(--accent); }
+
+/* engine dialogs that may still appear (image crop, element link, etc.) */
+.excalidraw .Modal__content, .excalidraw .Island { font-family: var(--font); }
+.excalidraw .Island { background: var(--surface) !important; border-radius: 14px; }
+.excalidraw .Toast { font-family: var(--font); border-radius: 12px; background: var(--text) !important; color: var(--bg) !important; }
